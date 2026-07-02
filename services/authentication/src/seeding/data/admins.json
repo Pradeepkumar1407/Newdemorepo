@@ -1,0 +1,32 @@
+[
+    {
+        "email":"master@aeroflow.com",
+        "password":"master",
+        "role":"MASTER",
+        "name":"master"
+    },
+    {
+        "email":"admin@aeroflow.com",
+        "password":"admin",
+        "role":"SUBADMIN",
+        "name":"sub-admin"
+    },
+    {
+        "email":"reception@aeroflow.com",
+        "password":"reception",
+        "role":"RECEPTION",
+        "name":"reception"
+    },
+    {
+        "email":"teleadmin@aeroflow.com",
+        "password":"teleadmin",
+        "role":"TELEADMIN",
+        "name":"telecalling admin"
+    },
+    {
+        "email":"hod@aeroflow.com",
+        "password":"hod",
+        "role":"HOD",
+        "name":"training admin"
+    }
+]
